@@ -1,0 +1,85 @@
+{
+	"info": {
+		"_postman_id": "646edfa3-53b4-43d3-aca3-d8613ac887c7",
+		"name": "User-Service-API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45890006",
+		"_collection_link": "https://kaushal-5066028.postman.co/workspace/Kaushal's-Workspace~e1c869c8-5888-41de-8ec4-1455df9cc312/collection/45890006-646edfa3-53b4-43d3-aca3-d8613ac887c7?action=share&source=collection_link&creator=45890006"
+	},
+	"item": [
+		{
+			"name": "api/auth/register",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "JWT 12345",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n   \"username\":\"c2@gmail.com\",\r\n    \"password\":\"123456\",\r\n    \"roles\":[{\"roleName\":\"ADMIN\"}]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/user/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"user",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/auth/register",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n    \"username\":\"c1@gmail.com\",\r\n    \"password\":\"123456\",\r\n    \"roles\":[{\"roleName\":\"ADMIN\"}]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/user/101",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"user",
+						"101"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
